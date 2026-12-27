@@ -1,79 +1,39 @@
 # IT Toolbox
 
-<div align="center">
+简体中文 · [English](README.en.md) | [上游在线工具箱](https://ittool.pp.ua)
 
-**开发者工具箱** — 146 款实用工具，基于 Cloudflare Pages Functions 全栈部署
+开发者常用工具集合，基于 React、Vite、TypeScript、Cloudflare Pages Functions。多数格式化、编码、文本、图片工具可在浏览器运行；网络查询及 AI 功能需要后端，不要把敏感信息提交给这些工具。
 
-[![Version](https://img.shields.io/badge/version-3.0.0-blue.svg)](https://github.com/your-username/it-toolbox)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-Pages-orange.svg)](https://pages.cloudflare.com/)
-[![zread](https://img.shields.io/badge/Ask_Zread-_.svg?style=flat&color=00b0aa&labelColor=000000&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQuOTYxNTYgMS42MDAxSDIuMjQxNTZDMS44ODgxIDEuNjAwMSAxLjYwMTU2IDEuODg2NjQgMS42MDE1NiAyLjI0MDFWNC45NjAxQzEuNjAxNTYgNS4zMTM1NiAxLjg4ODEgNS42MDAxIDIuMjQxNTYgNS42MDAxSDQuOTYxNTZDNS4zMTUwMiA1LjYwMDEgNS42MDE1NiA1LjMxMzU2IDUuNjAxNTYgNC45NjAxVjIuMjQwMUM1LjYwMTU2IDEuODg2NjQgNS4zMTUwMiAxLjYwMDEgNC45NjE1NiAxLjYwMDFaIiBmaWxsPSIjZmZmIi8%2BCjxwYXRoIGQ9Ik00Ljk2MTU2IDEwLjM5OTlIMi4yNDE1NkMxLjg4ODEgMTAuMzk5OSAxLjYwMTU2IDEwLjY4NjQgMS42MDE1NiAxMS4wMzk5VjEzLjc1OTlDMS42MDE1NiAxNC4xMTM0IDEuODg4MSAxNC4zOTk5IDIuMjQxNTYgMTQuMzk5OUg0Ljk2MTU2QzUuMzE1MDIgMTQuMzk5OSA1LjYwMTU2IDE0LjExMzQgNS42MDE1NiAxMy43NTk5VjExLjAzOTlDNS42MDE1NiAxMC42ODY0IDUuMzE1MDIgMTAuMzk5OSA0Ljk2MTU2IDEwLjM5OTlaIiBmaWxsPSIjZmZmIi8%2BCjxwYXRoIGQ9Ik0xMy43NTg0IDEuNjAwMUgxMS4wMzg0QzEwLjY4NSAxLjYwMDEgMTAuMzk4NCAxLjg4NjY0IDEwLjM5ODQgMi4yNDAxVjQuOTYwMUMxMC4zOTg0IDUuMzEzNTYgMTAuNjg1IDUuNjAwMSAxMS4wMzg0IDUuNjAwMUgxMy43NTg0QzE0LjExMTkgNS42MDAxIDE0LjM5ODQgNS4zMTM1NiAxNC4zOTg0IDQuOTYwMVYyLjI0MDFDMTQuMzk4NCAxLjg4NjY0IDE0LjExMTkgMS42MDAxIDEzLjc1ODQgMS42MDAxWiIgZmlsbD0iI2ZmZiIvPgo8cGF0aCBkPSJNNCAxMkwxMiA0TDQgMTJaIiBmaWxsPSIjZmZmIi8%2BCjxwYXRoIGQ9Ik00IDEyTDEyIDQiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K&logoColor=ffffff)](https://zread.ai/Zoroaaa/it-toolbox)
+## 快速开始
 
-[快速开始](./docs/QUICKSTART.md) · [API 文档](./docs/API.md) · [部署指南](./docs/DEPLOYMENT.md)
+建议 Node.js 22、pnpm 9（packageManager 固定 9.0.0）。
 
-</div>
+```bash
+git clone https://github.com/NornsInteractive/it-toolbox.git
+cd it-toolbox
+pnpm install
+pnpm dev
+```
 
----
+访问 http://localhost:5173，按分类或 Ctrl/Cmd+K 搜索，输入示例数据并查看结果；收藏常用工具、查看历史、切换中英文和主题。在 JSON 格式化工具输入 `{"hello":"world"}` 即可测试本地功能。PWA 可缓存部分资源，联网功能仍需要网络。
 
-## 🔗 快速访问
+调试后端：复制 `wrangler.example.toml` 为本地 `wrangler.toml`，使用自己的测试资源；先 `pnpm build`，再在另一个终端 `pnpm pages:dev`。Vite 将 /api 代理到 127.0.0.1:8788。
 
-<div align="center">
+```bash
+pnpm typecheck
+pnpm lint
+pnpm build
+pnpm preview
+```
 
-| 资源类型 | 链接 | 备注 |
-|---------|------|------|
-| 📖 项目文档 | 👉 [完整介绍](https://zread.ai/Zoroaaa/it-toolbox) | 详细的项目说明和使用指南 |
-| 🚀 在线体验 | 👉 [https://ittool.wort.uk](https://ittool.wort.uk) | 体验完整功能 |
+## 配置与部署
 
-</div>
+自有 Cloudflare Pages 项目设置：构建 `pnpm build`，输出 `dist`，根目录 /，绑定 `CACHE` (KV)、`AI` (Workers AI)，汇率功能可选运行时 Secret `EXCHANGE_API_KEY`。本地配置文件已忽略，生产使用 Dashboard；不要改动现有绑定或将机密放入前端。AI 输入会传往后端模型，生成的代码/SQL/命令需人工核验；第三方网络工具结果可能变化。部署前核对账户和现有站点，避免直接运行会发布到 `it-toolbox` 项目的 `pnpm deploy`，应先检查独立预览环境。费用以实际用量为准。
 
-## 项目简介
+## 工具目录与维护
 
-IT Toolbox 是一款面向开发者的在线工具箱，集成 146 款高频开发工具，覆盖格式化、编码解码、加密安全、网络查询、文本处理、颜色设计、AI增强等多个类别。
+以下为原文档的功能目录和路线图（历史数量、版本不代表每次构建的实际注册数）。实际工具以 `src/registry.ts` 为准。
 
-### 核心特性
-
-| 特性 | 说明 |
-|------|------|
-| 🚀 **零延迟** | 90% 工具在浏览器端运行，无需等待服务器响应 |
-| 🔒 **隐私安全** | 敏感数据（密码、密钥）本地处理，不上传服务器 |
-| 🌍 **全球加速** | 基于 Cloudflare CDN，全球 300+ 边缘节点 |
-| 📱 **响应式设计** | 完美适配桌面端和移动端 |
-| 🌙 **深色模式** | 支持亮色/深色/跟随系统三种主题 |
-| ⌨️ **快捷操作** | `Ctrl/Cmd + K` 全局搜索，高效访问工具 |
-
-### 技术栈
-
-| 类型 | 技术 |
-|------|------|
-| 前端框架 | React 18 · TypeScript 5 |
-| 路由管理 | TanStack Router |
-| 状态管理 | Zustand |
-| 样式方案 | Tailwind CSS |
-| 后端框架 | Hono |
-| 部署平台 | Cloudflare Pages Functions |
-
----
-
-## 功能概览
-
-### 工具统计
-
-| 分类 | 工具数量 | 说明 |
-|------|----------|------|
-| 格式化 | 15 | JSON/Markdown/YAML/XML/SQL/CSS/JS/TOML/CSV/JSONPath/JSON转CSV/HTML预览/JSON表格/JSON合并/Schema验证 |
-| 编码解码 | 11 | Base64/URL/JWT/HTML实体/Hex/Unicode/摩斯密码/二进制/ROT13/Punycode/ASCII表 |
-| 加密安全 | 11 | Hash/AES/RSA/HMAC/Bcrypt/SSH/JWT生成/证书解析/文件校验/JWT验证/密码强度 |
-| 文本处理 | 13 | 命名转换/占位文本/正则测试/文本统计/Diff/变换/转义/Cron/相似度/行处理/JSON转类型/数学计算/正则生成 |
-| 颜色设计 | 10 | 颜色选择器/渐变生成/配色方案/对比度/色盲模拟/Tailwind色板/Box Shadow/色彩空间/clip-path/Flexbox |
-| 网络 HTTP | 15 | IP查询/DNS/URL解析/HTTP状态码/请求头/MIME类型/子网计算/UA解析/cURL转换/API测试/WHOIS/SSL检测/安全头/端口参考/邮箱验证 |
-| 时间日期 | 7 | 时间戳转换/日期计算/时区转换/时长格式化/日历生成/多格式时间 |
-| 生成器 | 12 | UUID/密码/NanoID/ULID/ObjectID/假数据/二维码生成/二维码识别/占位图/条形码/JSON生成/SQL生成 |
-| 图片媒体 | 8 | 图片压缩/格式转换/尺寸调整/SVG优化/SVG转DataURI/Favicon/EXIF/取色 |
-| 开发规范 | 8 | gitignore/许可证/README/Commit规范/SemVer/OpenAPI/JSON Schema/Meta标签 |
-| 单位换算 | 9 | 进制转换/汇率换算/数字单位/数据存储/色彩空间/CSS单位/宽高比/罗马数字/扩展进制 |
-| AI 增强 | 12 | AI代码解释/AI正则生成/AI SQL生成/AI代码Review/AI生成Schema/AI生成提交信息/AI结构化提取/AI翻译/AI报错解释/AI命名助手/AI生成Mock数据/AI Shell命令生成 |
-| DevOps | 4 | Sitemap生成/robots.txt生成/.htaccess生成/Changelog生成 |
-| **总计** | **146** | |
 
 ### 已实现工具（v2.0.0）
 
@@ -261,184 +221,6 @@ IT Toolbox 是一款面向开发者的在线工具箱，集成 146 款高频开�
 
 ---
 
-## 快速开始
-
-### 环境要求
-
-- Node.js >= 18.0
-- pnpm >= 8.0
-
-### 安装与运行
-
-```bash
-# 克隆仓库
-git clone https://github.com/your-username/it-toolbox.git
-cd it-toolbox
-
-# 安装依赖
-pnpm install
-
-# 启动开发服务器
-pnpm dev
-
-# 访问 http://localhost:5173
-```
-
-### 常用命令
-
-```bash
-# 前端开发（推荐日常使用）
-pnpm dev
-
-# 全栈开发（调试 API 时使用）
-pnpm dev          # 终端1：启动 Vite
-pnpm pages:dev    # 终端2：启动 Wrangler
-
-# 类型检查
-pnpm typecheck
-
-# 构建
-pnpm build
-
-# 本地预览
-pnpm preview
-
-# 部署到 Cloudflare Pages
-pnpm deploy
-```
-
----
-
-## 项目结构
-
-```
-it-toolbox/
-├── src/                          # 前端源码
-│   ├── components/               # React 组件
-│   │   ├── layout/               # 布局组件
-│   │   │   ├── Header.tsx        # 顶部导航栏
-│   │   │   └── Sidebar.tsx       # 侧边栏分类导航
-│   │   ├── tool/                 # 工具相关组件
-│   │   │   └── ToolLayout.tsx    # 工具通用容器
-│   │   └── ui/                   # UI 基础组件
-│   │       ├── ThemeToggle.tsx   # 主题切换
-│   │       └── ToolCard.tsx      # 工具卡片
-│   ├── hooks/                    # 自定义 Hooks
-│   │   └── useClipboard.ts       # 剪贴板操作
-│   ├── pages/                    # 页面组件
-│   │   ├── HomePage.tsx          # 首页
-│   │   ├── CategoryPage.tsx      # 分类页
-│   │   ├── ToolPage.tsx          # 工具页
-│   │   ├── FavoritesPage.tsx     # 收藏页
-│   │   └── HistoryPage.tsx       # 历史页
-│   ├── store/                    # 状态管理
-│   │   └── app.ts                # Zustand Store
-│   ├── tools/                    # 工具目录
-│   │   ├── json-formatter/       # JSON 格式化工具
-│   │   │   ├── meta.ts           # 工具元信息
-│   │   │   └── index.tsx         # 工具 UI
-│   │   └── ...                   # 其他工具
-│   ├── utils/                    # 工具函数
-│   │   └── icons.ts              # 图标映射
-│   ├── index.css                 # 全局样式
-│   ├── main.tsx                  # 应用入口
-│   ├── registry.ts               # 工具注册表
-│   └── routeTree.tsx             # 路由配置
-│
-├── functions/                    # Cloudflare Pages Functions
-│   └── api/
-│       ├── [[route]].ts          # Hono 入口
-│       └── routes/               # API 路由模块
-│           ├── ip.ts             # IP 查询接口
-│           ├── dns.ts            # DNS 查询接口
-│           └── ai.ts             # AI 增强接口
-│
-├── packages/                     # 共享包
-│   ├── core/                     # 核心计算逻辑
-│   │   ├── index.ts              # 导出入口
-│   │   ├── encoding.ts           # 编解码逻辑
-│   │   ├── crypto.ts             # 加密逻辑
-│   │   ├── format.ts             # 格式化逻辑
-│   │   ├── text.ts               # 文本处理逻辑
-│   │   ├── color.ts              # 颜色处理逻辑
-│   │   ├── datetime.ts           # 时间日期逻辑
-│   │   ├── generator.ts          # 生成器逻辑
-│   │   └── ...                   # 其他模块
-│   └── types/                    # 类型定义
-│       ├── api.ts                # API 类型
-│       └── tool.ts               # 工具类型
-│
-├── docs/                         # 文档
-│   ├── API.md                    # API 文档
-│   ├── ARCHITECTURE.md           # 架构设计
-│   ├── DEPLOYMENT.md             # 部署指南
-│   ├── QUICKSTART.md             # 快速开始
-│   └── changelog/                # 更新日志
-│
-├── wrangler.toml                 # Cloudflare 配置
-├── vite.config.ts                # Vite 配置
-├── tailwind.config.js            # Tailwind 配置
-└── package.json                  # 项目配置
-```
-
----
-
-## 新增工具
-
-添加新工具只需 5 步：
-
-1. 在 `src/tools/` 下创建新文件夹
-2. 创建 `meta.ts`（工具元信息）
-3. 创建 `index.tsx`（工具 UI 组件）
-4. 在 `src/registry.ts` 中添加注册记录
-5. 在 `src/pages/ToolPage.tsx` 添加懒加载映射
-
-详细说明请参考 [架构设计文档](./docs/ARCHITECTURE.md)。
-
----
-
-## 部署
-
-### 自动部署（推荐）
-
-项目采用 GitHub 直连 Cloudflare Pages，push 到 main 分支自动构建部署：
-
-```bash
-git add .
-git commit -m "feat: add new tool"
-git push origin main
-```
-
-### 手动部署
-
-```bash
-pnpm build
-pnpm deploy
-```
-
-### Fork 用户部署须知
-
-> ⚠️ **重要**：本项目不包含 `wrangler.toml` 配置文件（已加入 `.gitignore`），Fork 用户需要自行创建配置文件或在 Cloudflare Dashboard 手动绑定资源。
->
-> **推荐方式**：在 Cloudflare Dashboard 中绑定 KV、R2、AI 资源，无需创建 `wrangler.toml` 文件。
->
-> **本地开发**：如需本地调试，请复制 `wrangler.example.toml` 为 `wrangler.toml` 并填入你的配置。
-
-详细部署步骤请参考 [部署文档](./docs/DEPLOYMENT.md)。
-
----
-
-## 文档
-
-| 文档 | 说明 |
-|------|------|
-| [API 文档](./docs/API.md) | API 接口规范、参数说明、使用示例 |
-| [架构设计](./docs/ARCHITECTURE.md) | 系统架构、模块划分、技术选型 |
-| [部署指南](./docs/DEPLOYMENT.md) | 环境要求、部署步骤、常见问题 |
-| [快速开始](./docs/QUICKSTART.md) | 面向新用户的入门指南 |
-| [更新日志](./docs/changelog/) | 版本变更记录 |
-
----
 
 ## 开发路线图
 
@@ -482,28 +264,16 @@ pnpm deploy
 
 ---
 
-## 贡献指南
 
-欢迎提交 Issue 和 Pull Request！
+## 代码结构与贡献
 
-1. Fork 本仓库
-2. 创建特性分支 (`git checkout -b feature/amazing-feature`)
-3. 提交更改 (`git commit -m 'feat: add amazing feature'`)
-4. 推送到分支 (`git push origin feature/amazing-feature`)
-5. 创建 Pull Request
+`src/tools/` 工具组件和元信息，`src/registry.ts` 注册表，`src/pages/ToolPage.tsx` 懒加载，`packages/core/` 共享逻辑，`functions/api/` Hono API。新增工具在独立分支创建 meta.ts 和 index.tsx、注册及懒加载映射，再提交 PR。详细见：
 
----
+- [快速开始](docs/QUICKSTART.md)
+- [架构设计](docs/ARCHITECTURE.md)
+- [API](docs/API.md)
+- [部署](docs/DEPLOYMENT.md)
+- [更新日志](docs/changelog/)
+- [开发路线图](docs/IT-Toolbox-开发路线图-v3.md)
 
-## 许可证
-
-本项目基于 [MIT](LICENSE) 许可证开源。
-
----
-
-<div align="center">
-
-**IT Toolbox** - 让开发更高效！
-
-[在线使用](https://ittool.pp.ua) · [反馈建议](https://github.com/Zoroaaa/it-toolbox/issues)
-
-</div>
+上游 [Zoroaaa/it-toolbox](https://github.com/Zoroaaa/it-toolbox) · [反馈](https://github.com/Zoroaaa/it-toolbox/issues) · [MIT 许可证](LICENSE)（Copyright An）。
